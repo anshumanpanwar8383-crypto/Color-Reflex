@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Your Score</title>
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(135deg,#020617,#1e3a8a);
+      font-family:Arial;
+      color:white;
+    }
+    .card{
+      background:rgba(255,255,255,0.1);
+      padding:30px;
+      border-radius:20px;
+      text-align:center;
+      box-shadow:0 20px 40px rgba(0,0,0,0.5);
+      width:300px;
+    }
+    h1{margin-bottom:20px;}
+    button{
+      padding:10px 20px;
+      border:none;
+      border-radius:12px;
+      background:#22c55e;
+      font-size:16px;
+      cursor:pointer;
+      margin-top:20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Game Over</h1>
+    <p>Last Score: <span id="last"></span></p>
+    <p>Best Score: <span id="best"></span></p>
+    <button onclick="playAgain()">Play Again</button>
+  </div>
+
+  <script>
+    document.getElementById("last").textContent =
+      localStorage.getItem("lastScore") || 0;
+
+    document.getElementById("best").textContent =
+      localStorage.getItem("bestScore") || 0;
+
+    function playAgain(){
+      window.location.href = "index.html";
+    }
+  </script>
+
+</body>
+</html>

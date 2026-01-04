@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Color Reflex</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game">
+    <h1>Color Reflex</h1>
+    <p>Score: <span id="score">0</span></p>
+    <p id="targetText">Click the color shown</p>
+
+    <div id="targetColor"></div>
+
+    <div class="buttons">
+      <button class="colorBtn" onclick="check('red')">Red</button>
+      <button class="colorBtn" onclick="check('blue')">Blue</button>
+      <button class="colorBtn" onclick="check('green')">Green</button>
+      <button class="colorBtn" onclick="check('yellow')">Yellow</button>
+    </div>
+
+    <button id="startBtn" onclick="startGame()">Start Game</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
